@@ -1,0 +1,17 @@
+{
+  "watch": [
+    "controllers",
+    "models",
+    "routes",
+    "services",
+    "utils",
+    "index.js"
+  ],
+  "ignore": [
+    "client/*",
+    "scratch/*",
+    "docs/*",
+    "node_modules/*"
+  ],
+  "ext": "js,json"
+}

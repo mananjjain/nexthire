@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+  <title id="title">NextHire</title>
+  <desc id="desc">NextHire logo</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#078df5"/>
+      <stop offset="1" stop-color="#303cff"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4230ff"/>
+      <stop offset="1" stop-color="#7125df"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#blue)" d="M24 145V53c0-29 37-43 57-21l58 63-30 27-35-38v61z"/>
+  <path fill="url(#purple)" d="M139 62V145c0 22-29 34-46 19l-38-34 25-25 22 19V62z"/>
+  <circle cx="143" cy="27" r="20" fill="url(#purple)"/>
+  <text x="190" y="137" fill="#142b55" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="-4">Next</text>
+  <text x="450" y="137" fill="url(#blue)" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="-4">H</text>
+  <text x="529" y="137" fill="url(#purple)" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="-4">ire</text>
+</svg>
